@@ -1,6 +1,10 @@
-# MedCare-80B Multi-Channel Medical Assistant
+# MedCare-80B WhatsApp Medical Assistant
 
-An advanced, cosmic-level AI-powered medical assistant that provides healthcare guidance through both WhatsApp and SMS using Twilio. Features comprehensive medical knowledge, advanced symptom detection, and emergency risk assessment.
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/sujitvinu123/health-bot)
+
+An advanced, cosmic-level AI-powered medical assistant that provides healthcare guidance through WhatsApp and SMS using Twilio. Features comprehensive medical knowledge, advanced symptom detection, emergency risk assessment, and multilingual support for 25+ languages.
+
+**🚀 LIVE DEMO**: WhatsApp Bot Active at `+14155238886`
 
 ## Features
 
@@ -392,6 +396,34 @@ System messages for: emergency_protocol, consultation_recommended, disclaimer, h
 - Review response templates match your use case
 - Ensure system messages are properly formatted JSON
 
+## 📚 GitHub Repository
+
+This project is hosted on GitHub: **[sujitvinu123/health-bot](https://github.com/sujitvinu123/health-bot)**
+
+### Repository Structure
+- **Source Code**: Complete MedCare-80B implementation
+- **Configuration**: All necessary setup files and templates
+- **Documentation**: Comprehensive guides and setup instructions
+- **Medical Database**: Advanced healthcare knowledge base
+- **Testing Scripts**: Verification and testing utilities
+
+### Getting Started with GitHub
+```bash
+# Clone the repository
+git clone https://github.com/sujitvinu123/health-bot.git
+cd health-bot
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Configure environment
+cp env.example .env
+# Edit .env with your Twilio credentials
+
+# Start the bot
+python app.py
+```
+
 ## License
 
-This project is for educational purposes. Ensure compliance with medical regulations in your jurisdiction.
+This project is for educational and healthcare assistance purposes. Ensure compliance with medical regulations in your jurisdiction. Always consult healthcare professionals for medical advice.
