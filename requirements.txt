@@ -1,0 +1,6 @@
+flask
+twilio
+python-dotenv
+deep-translator
+requests
+gunicorn
